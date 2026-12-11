@@ -29,9 +29,9 @@
   "peerDependencies": {
     "@supabase/ssr": ">=0.5.0",
     "@supabase/supabase-js": ">=2.0.0",
-    "next": "^14",
-    "react": "^18",
-    "react-dom": "^18"
+    "next": "^14 || ^15 || ^16",
+    "react": "^18 || ^19",
+    "react-dom": "^18 || ^19"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.1.0",
@@ -53,8 +53,7 @@
     "date-fns": "^3.3.0",
     "lucide-react": "^0.462.0",
     "sonner": "^1.7.0",
-    "tailwind-merge": "^2.2.0",
-    "zod": "^3.22.0"
+    "tailwind-merge": "^2.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.0",
